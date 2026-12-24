@@ -9,7 +9,7 @@ $database = "cempe";
 $conn = mysqli_connect($host, $user, $password, $database);
 
 if (!$conn) {
-    die("Koneksi database gagal: " . mysqli_connect_error());
+    die("Koneksi database gagall: " . mysqli_connect_error());
 }
 
 ?>
